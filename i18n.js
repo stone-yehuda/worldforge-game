@@ -4,6 +4,11 @@
 // overrides it and is remembered on this device.
 const STRINGS = {
  "en": {
+  "mobEyebrow": "A separate game, set in the same world",
+  "mobTitle": "Worldforge Mobile",
+  "mobBody": "Not the PC game on a phone: a different game, built for touch from the first line. Raise a fortress, recruit battalions and win short battles with formations and flanks. Android only for now, and an early prototype.",
+  "dlAndroid": "Download for Android",
+  "mobNote": "Open the downloaded file on your phone. Android will ask you to allow installs from your browser or files app the first time: allow it, then tap <em>Install</em>. A newer version installs over the old one.",
   "specCpu": "Processor",
   "eyebrow": "A science-fantasy real-time strategy game",
   "tag1": "Magic and machine, made to work together.",
@@ -93,6 +98,11 @@ const STRINGS = {
   "updError": "Couldn't load the list. See all builds on GitHub."
  },
  "es": {
+  "mobEyebrow": "Un juego distinto, en el mismo mundo",
+  "mobTitle": "Worldforge Mobile",
+  "mobBody": "No es el juego de PC en un teléfono: es otro juego, pensado para pantalla táctil desde el principio. Levanta una fortaleza, recluta batallones y gana batallas cortas con formaciones y flancos. Por ahora solo Android, y es un prototipo temprano.",
+  "dlAndroid": "Descargar para Android",
+  "mobNote": "Abre el archivo descargado en tu teléfono. La primera vez, Android te pedirá permitir instalaciones desde tu navegador o gestor de archivos: permítelo y toca <em>Instalar</em>. Una versión nueva se instala encima de la anterior.",
   "specCpu": "Procesador",
   "eyebrow": "Un juego de estrategia en tiempo real de ciencia fantástica",
   "tag1": "Magia y máquina, hechas para trabajar juntas.",
@@ -182,6 +192,11 @@ const STRINGS = {
   "updError": "No se pudo cargar la lista. Consulta todas las versiones en GitHub."
  },
  "pt": {
+  "mobEyebrow": "Um jogo à parte, no mesmo mundo",
+  "mobTitle": "Worldforge Mobile",
+  "mobBody": "Não é o jogo de PC no celular: é outro jogo, feito para toque desde o início. Erga uma fortaleza, recrute batalhões e vença batalhas curtas com formações e flancos. Por enquanto só Android, e é um protótipo inicial.",
+  "dlAndroid": "Baixar para Android",
+  "mobNote": "Abra o arquivo baixado no celular. Na primeira vez, o Android vai pedir para permitir instalações do navegador ou do app de arquivos: permita e toque em <em>Instalar</em>. Uma versão nova instala por cima da antiga.",
   "specCpu": "Processador",
   "eyebrow": "Um jogo de estratégia em tempo real de ficção científica e fantasia",
   "tag1": "Magia e máquina, feitas para trabalhar juntas.",
@@ -271,6 +286,11 @@ const STRINGS = {
   "updError": "Não foi possível carregar a lista. Veja todas as versões no GitHub."
  },
  "fr": {
+  "mobEyebrow": "Un jeu à part, dans le même monde",
+  "mobTitle": "Worldforge Mobile",
+  "mobBody": "Ce n'est pas le jeu PC sur téléphone : c'est un autre jeu, pensé pour le tactile dès le départ. Bâtissez une forteresse, recrutez des bataillons et gagnez des batailles courtes grâce aux formations et aux flancs. Android uniquement pour l'instant, et c'est un prototype précoce.",
+  "dlAndroid": "Télécharger pour Android",
+  "mobNote": "Ouvrez le fichier téléchargé sur votre téléphone. La première fois, Android vous demandera d'autoriser les installations depuis votre navigateur ou votre gestionnaire de fichiers : autorisez-les, puis touchez <em>Installer</em>. Une nouvelle version s'installe par-dessus l'ancienne.",
   "specCpu": "Processeur",
   "eyebrow": "Un jeu de stratégie en temps réel de science-fantasy",
   "tag1": "La magie et la machine, faites pour s'unir.",
@@ -360,6 +380,11 @@ const STRINGS = {
   "updError": "Impossible de charger la liste. Voir toutes les versions sur GitHub."
  },
  "de": {
+  "mobEyebrow": "Ein eigenes Spiel in derselben Welt",
+  "mobTitle": "Worldforge Mobile",
+  "mobBody": "Nicht das PC-Spiel auf dem Handy, sondern ein anderes Spiel, von Anfang an für Touch gebaut. Errichte eine Festung, rekrutiere Bataillone und gewinne kurze Schlachten mit Formationen und Flanken. Vorerst nur für Android, und ein früher Prototyp.",
+  "dlAndroid": "Für Android herunterladen",
+  "mobNote": "Öffne die heruntergeladene Datei auf dem Handy. Beim ersten Mal fragt Android, ob Installationen aus deinem Browser oder Dateimanager erlaubt sind: erlaube es und tippe auf <em>Installieren</em>. Eine neuere Version wird über die alte installiert.",
   "specCpu": "Prozessor",
   "eyebrow": "Ein Science-Fantasy-Echtzeitstrategiespiel",
   "tag1": "Magie und Maschine, geschaffen füreinander.",
