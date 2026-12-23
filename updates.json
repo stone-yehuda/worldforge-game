@@ -1,5 +1,14 @@
 {
   "_about": "Player-facing patch notes, keyed by release tag, newest first. Add an entry when a build is published; a release with no entry shows a generic line. English only.",
+  "build-20261223-1133": [
+    "Battles hit harder: armies crash into each other and stay locked in the fight, and soldiers twitch far less in a crowd.",
+    "Arrows, bullets and spells now leave the weapon that fires them, and ranged units shoot instead of swinging.",
+    "The battle maps are rebuilt, with roads, farms, ruins and new ground.",
+    "Save and load your skirmish battles, with autosaves.",
+    "Skirmish has three levels: Easy, Normal and Hard.",
+    "Shields, weapons and banners of 26 units are repainted.",
+    "Fixes in the campaign's third and fourth missions."
+  ],
   "build-20261115-0243": [
     "Worldforge now runs on Mac, and updates itself the same way the Windows version does.",
     "New portrait art for two Fervent units."
