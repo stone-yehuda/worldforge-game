@@ -1,5 +1,12 @@
 {
   "_about": "Player-facing patch notes, keyed by release tag, newest first. Add an entry when a build is published; a release with no entry shows a generic line. English only.",
+  "build-20261223-2219": [
+    "Battles you saved in the last version load in this one.",
+    "New gold and aether deposits: twelve shapes that glint and glow.",
+    "Every building has its own story in the Roster.",
+    "The opening shows the rim of the Scar, with repainted battle pictures.",
+    "The launcher drops a download that stalls and carries on where it was."
+  ],
   "build-20261223-1133": [
     "Battles hit harder: armies crash into each other and stay locked in the fight, and soldiers twitch far less in a crowd.",
     "Arrows, bullets and spells now leave the weapon that fires them, and ranged units shoot instead of swinging.",
